@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f2a93b"/>
+      <stop offset="1" stop-color="#e35a2c"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#40281a"/>
+      <stop offset="1" stop-color="#23140b"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="28" fill="#14100c"/>
+  <rect x="36" y="40" width="140" height="260" rx="24" fill="url(#g2)"/>
+  <rect x="58" y="64" width="96" height="210" rx="18" fill="url(#g1)"/>
+  <rect x="76" y="86" width="60" height="168" rx="12" fill="#f7d08a"/>
+  <rect x="40" y="280" width="132" height="18" rx="9" fill="#7a4c2a"/>
+  <rect x="216" y="70" width="220" height="220" rx="26" fill="#1f1711" stroke="#f2a93b" stroke-width="2"/>
+  <path d="M250 120h150v20H250z" fill="#f2a93b"/>
+  <path d="M250 160h120v18H250z" fill="#e35a2c"/>
+  <path d="M250 200h140v18H250z" fill="#2bb673"/>
+  <path d="M250 240h100v18H250z" fill="#f7d08a"/>
+  <circle cx="362" cy="120" r="10" fill="#2bb673"/>
+  <circle cx="332" cy="160" r="8" fill="#f2a93b"/>
+  <circle cx="378" cy="200" r="9" fill="#e35a2c"/>
+</svg>
